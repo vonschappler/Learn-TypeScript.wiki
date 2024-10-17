@@ -1,0 +1,13 @@
+This wiki was created with a set of personal annotations taken while I was taking the classes from the course **Learn TypeScript**, by **Bob Ziroll**.
+
+The repository folder structure was made a bit different than suggested in the course, once it was structured accordingly to the course sections(modules) and not by the set of projects coded during the learning process in the course.
+
+## Lectures Listing:
+
+1. [Introduction to TypeScript](./Introduction-to-TypeScript)
+
+This class of the course is focused in providing a quick overview about TypeScript
+
+1. [Introducing the Pizza App](./Pizza-Application)
+
+T 
