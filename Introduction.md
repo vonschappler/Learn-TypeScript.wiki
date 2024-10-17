@@ -10,4 +10,4 @@ This class of the course is focused in providing a quick overview about TypeScri
 
 1. [Introducing the Pizza App](./Pizza-Application)
 
-T 
+This classe of the course is focused into creating the application that will be used throughout the course
