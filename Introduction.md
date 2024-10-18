@@ -8,6 +8,10 @@ The repository folder structure was made a bit different than suggested in the c
 
 This class of the course is focused in providing a quick overview about TypeScript
 
-1. [Introducing the Pizza App](./Pizza-Application)
+2. [Introducing the Pizza App](./Pizza-Application)
 
 This classe of the course is focused into creating the application that will be used throughout the course
+
+3. [Move to TypeScript](./Move-to-TypeScript)
+
+This class of the course is focused into converting the initial code provided into TypeScript
