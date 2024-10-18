@@ -8,3 +8,5 @@
 1. [Defensive Coding](./Defensive-coding)
 1. [Typing variables](./Typing-variables)
 1. [Typing Pizza App](./Typing-Pizza-App)
+1. [Custom types](./Custom-Types)
+1. [Nested Object types](./Nested-Object-types)

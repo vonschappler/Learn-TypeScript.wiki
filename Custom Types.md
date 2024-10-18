@@ -50,7 +50,32 @@ let person1: Person = {
 let person2: Person = {
   name: 'Mary',
   age: 18,
-  // the line below will trigger a typescript error, because the type Person does not expect isadult as a property, but isAdult
+  // the line below will trigger a potential error, because the type Person does not expect isadult as a property, but isAdult
   isadult: true,
 };
 ```
+
+<hr>
+
+## Using custom types on the Pizza App
+
+To talk briefely about this, let's moveback to our pizza application and "shape" the type declaration of your `menu` variable.
+
+To proceed with this, let's understand how each pizza object is constructed:
+
+- Is should  have two properties, **name** as a string and **price** as a number.
+
+With this in mind, it's time then to create our Pizza type:
+
+```ts
+type Pizza = {
+  name: string;
+  price: number;
+};
+```
+
+Also, after defining the types above, do not forget to add the appropriated type definitions on other parts of the code that may use them.
+
+Just by doing this we are now capable of looking though the code and we notice that there were some other potential TypeScript warnings which are related to the use of `cost` property when trying to add new Pizzas to your menu.
+
+Fixing this is easy: it's just a matter of replacing `cost` by `price`!

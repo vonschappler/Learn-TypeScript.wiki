@@ -28,3 +28,10 @@ This class of the course is focused into explaning the basic concepts about typi
 
 This class of the course is focused into explaning the basic concepts about typing variables
 
+7. [Custom Types](./Custom-Types)
+
+This class of the course is focused on providing basic knowledge on how to create custom types using TypeScript
+
+8. [Nested Object Types](./Nested-Object-types)
+
+This class of the course is focused into explaning how to work with nested object types in TypeScript
