@@ -40,6 +40,6 @@ This class of the course is focused into continue adding types to the Pizza App
 
 This class of the course is focused into explaning how to work with nested object types in TypeScript
 
-10. [Optional Types](./Opitional-Types)
+10. [Optional Types](./Optional-Types)
 
 This class of the course is focused into explaning how to create optional type definitions
