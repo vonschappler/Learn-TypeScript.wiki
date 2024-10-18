@@ -8,7 +8,7 @@ The repository folder structure was made a bit different than suggested in the c
 
 This class of the course is focused in providing a quick overview about TypeScript
 
-2. [Introducing the Pizza App](./Pizza-Application)
+2. [Introducing the Pizza App](./The-Pizza-Application)
 
 This classe of the course is focused into creating the application that will be used throughout the course
 
@@ -23,3 +23,8 @@ This class of the course is focused into exmplaning the concepts of defensive co
 5. [Typing variables](./Typing-variables)
 
 This class of the course is focused into explaning the basic concepts about typing variables
+
+6. [Typing the Pizza App](./Typing-Pizza-App)
+
+This class of the course is focused into explaning the basic concepts about typing variables
+

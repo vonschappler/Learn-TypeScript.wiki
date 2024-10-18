@@ -7,3 +7,4 @@
 1. [Move to TypeScript](./Move-to-TypeScript)
 1. [Defensive Coding](./Defensive-coding)
 1. [Typing variables](./Typing-variables)
+1. [Typing Pizza App](./Typing-Pizza-App)
