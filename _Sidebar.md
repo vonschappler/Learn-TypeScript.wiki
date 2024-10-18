@@ -7,6 +7,7 @@
 1. [Move to TypeScript](./Move-to-TypeScript)
 1. [Defensive Coding](./Defensive-coding)
 1. [Typing variables](./Typing-variables)
-1. [Typing Pizza App](./Typing-Pizza-App)
+1. [Typing Pizza App: part 1](./Typing-Pizza-App---part-1)
 1. [Custom types](./Custom-Types)
+1. [Typing Pizza App: part 2](./Typing-Pizza-App---part-2)
 1. [Nested Object types](./Nested-Object-types)

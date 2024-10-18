@@ -50,7 +50,3 @@ This is then a good opporunity to make use of nested types to implement this add
      address: Address;
    };
    ```
-
-<hr>
-
-## 

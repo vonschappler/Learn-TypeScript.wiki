@@ -24,14 +24,22 @@ This class of the course is focused into exmplaning the concepts of defensive co
 
 This class of the course is focused into explaning the basic concepts about typing variables
 
-6. [Typing the Pizza App](./Typing-Pizza-App)
+6. [Typing the Pizza App: Part 1](./Typing-Pizza-App---part-1)
 
-This class of the course is focused into explaning the basic concepts about typing variables
+This class of the course is focused into adding types to the Pizza App
 
 7. [Custom Types](./Custom-Types)
 
 This class of the course is focused on providing basic knowledge on how to create custom types using TypeScript
 
-8. [Nested Object Types](./Nested-Object-types)
+8. [Typing the Pizza App: Part 1](./Typing-Pizza-App---part-1)
+
+This class of the course is focused into continue adding types to the Pizza App
+
+9. [Nested Object Types](./Nested-Object-types)
 
 This class of the course is focused into explaning how to work with nested object types in TypeScript
+
+10. [Optional Types](./Opitional-Types)
+
+This class of the course is focused into explaning how to create optional type definitions
