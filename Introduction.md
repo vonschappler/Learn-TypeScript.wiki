@@ -19,3 +19,7 @@ This class of the course is focused into converting the initial code provided in
 4. [Defensive coding](./Defensive-coding)
 
 This class of the course is focused into exmplaning the concepts of defensive coding
+
+5. [Typing variables](./Typing-variables)
+
+This class of the course is focused into explaning the basic concepts about typing variables
