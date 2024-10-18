@@ -15,3 +15,7 @@ This classe of the course is focused into creating the application that will be 
 3. [Move to TypeScript](./Move-to-TypeScript)
 
 This class of the course is focused into converting the initial code provided into TypeScript
+
+4. [Defensive coding](./Defensive-coding)
+
+This class of the course is focused into exmplaning the concepts of defensive coding
