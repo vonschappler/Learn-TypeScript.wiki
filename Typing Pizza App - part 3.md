@@ -1,4 +1,4 @@
-## Adding nested type definitions to Pizza App
+## Adding array types definitions to Pizza App
 
 With the knowledge attained in the previous lectures it's now time to add the type definition to the our orders.
 

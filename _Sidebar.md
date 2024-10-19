@@ -14,3 +14,4 @@
 1. [Optional Properties](./Optional-Properties)
 1. [Typing Pizza App: part 3](./Typing-Pizza-App---part-3)
 1. [Array Types](./Array-Types)
+1. [Typing Pizza App: part 4](./Typing-Pizza-App---part-4)
