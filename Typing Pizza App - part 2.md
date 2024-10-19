@@ -16,7 +16,7 @@ And with that the basic type declarations should be added correctly into the Piz
 
 To proceed with this, let's understand how each pizza object is constructed:
 
-- Is should have two properties, **name** as a string and **price** as a number.
+- It should have two properties, **name** as a string and **price** as a number.
 
 With this in mind, it's time then to create our Pizza type:
 

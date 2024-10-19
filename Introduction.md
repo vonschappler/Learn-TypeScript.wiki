@@ -32,7 +32,7 @@ This class of the course is focused into adding types to the Pizza App
 
 This class of the course is focused on providing basic knowledge on how to create custom types using TypeScript
 
-8. [Typing the Pizza App: Part 1](./Typing-Pizza-App---part-1)
+8. [Typing the Pizza App: Part 2](./Typing-Pizza-App---part-2)
 
 This class of the course is focused into continue adding types to the Pizza App
 
@@ -40,6 +40,6 @@ This class of the course is focused into continue adding types to the Pizza App
 
 This class of the course is focused into explaning how to work with nested object types in TypeScript
 
-10. [Optional Types](./Optional-Types)
+10. [Optional Properties](./Optional-Properties)
 
-This class of the course is focused into explaning how to create optional type definitions
+This class of the course is focused into explaning how to create optional properties in type definitions
