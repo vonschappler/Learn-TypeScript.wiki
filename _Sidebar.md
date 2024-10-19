@@ -12,3 +12,4 @@
 1. [Typing Pizza App: part 2](./Typing-Pizza-App---part-2)
 1. [Nested Object types](./Nested-Object-types)
 1. [Optional Properties](./Optional-Properties)
+1. [Typing Pizza App: part 3](./Typing-Pizza-App---part-3)

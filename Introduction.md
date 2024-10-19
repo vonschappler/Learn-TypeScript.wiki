@@ -43,3 +43,7 @@ This class of the course is focused into explaning how to work with nested objec
 10. [Optional Properties](./Optional-Properties)
 
 This class of the course is focused into explaning how to create optional properties in type definitions
+
+11. [Typing the Pizza App: Part 3](./Typing-Pizza-App---part-3)
+
+This class of the course is focused into continue adding types to the Pizza App
