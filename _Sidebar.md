@@ -13,3 +13,4 @@
 1. [Nested Object types](./Nested-Object-types)
 1. [Optional Properties](./Optional-Properties)
 1. [Typing Pizza App: part 3](./Typing-Pizza-App---part-3)
+1. [Array Types](./Array-Types)

@@ -47,3 +47,7 @@ This class of the course is focused into explaning how to create optional proper
 11. [Typing the Pizza App: Part 3](./Typing-Pizza-App---part-3)
 
 This class of the course is focused into continue adding types to the Pizza App
+
+12. [Array Types](./Array-Types)
+
+This class of the course is focused into explaning how to properly create type definitions for arrays
