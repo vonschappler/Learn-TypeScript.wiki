@@ -63,3 +63,7 @@ This class of the course is focused into explaning the concepts related to liter
 15. [Unions](./Unions)
 
 This class of the course is focused into explaning the concepts unions
+
+16. [Typing the Pizza App: Part 5](./Typing-Pizza-App---part-5)
+
+This class of the course is focused into continue adding types to the Pizza App
