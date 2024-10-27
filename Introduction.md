@@ -55,3 +55,7 @@ This class of the course is focused into explaning how to properly create type d
 13. [Typing the Pizza App: Part 4](./Typing-Pizza-App---part-4)
 
 This class of the course is focused into continue adding types to the Pizza App
+
+13. [Literal Types](./Literal-Types)
+
+This class of the course is focused into explaning the concepts related to literal types declarations
