@@ -18,3 +18,4 @@
 1. [Literal Types](./Literal-Types)
 1. [Unions](./Unions)
 1. [Typing Pizza App: part 5](./Typing-Pizza-App---part-5)
+1. [Typing Pizza App: part 6](./Typing-Pizza-App---part-6)

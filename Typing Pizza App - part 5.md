@@ -21,5 +21,3 @@ Notice tough, that this would now cause an type error for when a new order is be
 ```typescript
 const newOrder: Order = { id: orderId++, pizza, status: 'ordered' };
 ```
-
-<hr>

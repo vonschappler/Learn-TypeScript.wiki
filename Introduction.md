@@ -67,3 +67,7 @@ This class of the course is focused into explaning the concepts unions
 16. [Typing the Pizza App: Part 5](./Typing-Pizza-App---part-5)
 
 This class of the course is focused into continue adding types to the Pizza App
+
+17. [Typing the Pizza App: Part 6](./Typing-Pizza-App---part-6)
+
+This class of the course is focused into continue adding types to the Pizza App
