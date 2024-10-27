@@ -56,6 +56,10 @@ This class of the course is focused into explaning how to properly create type d
 
 This class of the course is focused into continue adding types to the Pizza App
 
-13. [Literal Types](./Literal-Types)
+14. [Literal Types](./Literal-Types)
 
 This class of the course is focused into explaning the concepts related to literal types declarations
+
+15. [Unions](./Unions)
+
+This class of the course is focused into explaning the concepts unions

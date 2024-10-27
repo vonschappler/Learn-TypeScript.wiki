@@ -16,3 +16,4 @@
 1. [Array Types](./Array-Types)
 1. [Typing Pizza App: part 4](./Typing-Pizza-App---part-4)
 1. [Literal Types](./Literal-Types)
+1. [Unions](./Unions)
