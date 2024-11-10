@@ -71,3 +71,7 @@ This class of the course is focused into continue adding types to the Pizza App
 17. [Typing the Pizza App: Part 6](./Typing-Pizza-App---part-6)
 
 This class of the course is focused into continue adding types to the Pizza App
+
+18. [Typing the Pizza App: Part 6](./Typing-Pizza-App---part-7)
+
+This class of the course is focused on working with narrowed types in our Pizza App.
