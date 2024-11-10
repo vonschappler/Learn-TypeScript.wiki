@@ -79,3 +79,7 @@ This class of the course is focused on working with narrowed types in our Pizza 
 19. [Returning Types](./Returning-Types)
 
 This class of the course is focused into understading the concetps of the types returned by functions.
+
+20. [Typing the Pizza App: Part 8](./Typing-Pizza-App---part-8)
+
+This class of the course is focused on working with narrowed types in our Pizza App.
