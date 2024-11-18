@@ -83,3 +83,7 @@ This class of the course is focused into understading the concetps of the types 
 20. [Typing the Pizza App: Part 8](./Typing-Pizza-App---part-8)
 
 This class of the course is focused on working with narrowed types in our Pizza App.
+
+21. [Any Type](./Any-type)
+
+This class of the course is focused on working with narrowed types in our Pizza App.

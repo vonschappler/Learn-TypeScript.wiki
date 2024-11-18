@@ -21,3 +21,5 @@
 1. [Typing Pizza App: part 6](./Typing-Pizza-App---part-6)
 1. [Typing Pizza App: part 7](./Typing-Pizza-App---part-7)
 1. [Returning Types](./Returning-Types)
+1. [Typing Pizza App: part 8](./Typing-Pizza-App---part-8)
+1. [Any Type](./Any-type)
