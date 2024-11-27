@@ -27,3 +27,4 @@
 1. [Utility Types](./Utility-Types)
 1. [Typing Pizza App: part 10](./Typing-Pizza-App---part-10)
 1. [Generics](./Generics)
+1. [Typing Pizza App: part 11](./Typing-Pizza-App---part-11)
