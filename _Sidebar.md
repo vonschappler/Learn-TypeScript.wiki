@@ -24,3 +24,4 @@
 1. [Typing Pizza App: part 8](./Typing-Pizza-App---part-8)
 1. [Any Type](./Any-type)
 1. [Typing Pizza App: part 9](./Typing-Pizza-App---part-9)
+1. [Utility Types](./Utility-Types)

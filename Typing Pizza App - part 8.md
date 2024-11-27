@@ -1,4 +1,4 @@
-# Adding return types to our functions
+## Adding return types to our functions
 
 In the previous lecture we covered how to declare return types. It's now time to put this into practice by adding the correct return types to our pizza application.
 
