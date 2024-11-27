@@ -99,3 +99,7 @@ This class of the course is focused into learning what are utility types and how
 24. [Typing the Pizza App: Part 10](./Typing-Pizza-App---part-10)
 
 This class of the course is focused into adding setting up types correctly with utility types
+
+23. [Generics](./Generics)
+
+This class of the course is focused into learning about Generics in TypeScript
