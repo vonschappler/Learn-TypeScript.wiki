@@ -88,10 +88,14 @@ This class of the course is focused on working with narrowed types in our Pizza 
 
 This class of the course is focused on working with narrowed types in our Pizza App.
 
-22. [Typing the Pizza App: Part 9](./Typing-Pizza-App---part-8)
+22. [Typing the Pizza App: Part 9](./Typing-Pizza-App---part-9)
 
 This class of the course is focused into adding a functionaly to create automatic ids to menu items
 
 23. [Utility Types](./Utility-Types)
 
 This class of the course is focused into learning what are utility types and how to use them in TypeScript
+
+24. [Typing the Pizza App: Part 10](./Typing-Pizza-App---part-10)
+
+This class of the course is focused into adding setting up types correctly with utility types
